@@ -1,0 +1,16 @@
+{
+  "name": "generador-hojas-ruta",
+  "version": "1.0.0",
+  "description": "Generador de hojas de ruta para equipos desde Excel.",
+  "main": "src/cli.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/cli.js",
+    "html": "node src/html-cli.js",
+    "leaders": "node src/leaderboard-cli.js",
+    "test": "node test/generator.test.js && node test/excel-layout.test.js && node test/leaderboard.test.js"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}
